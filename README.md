@@ -8,9 +8,10 @@ I'm a technical person exploring **AI and technical agents**. I'm currently work
 - 🐍 Small tools and APIs in Python
 
 ### Tools
-UiPath · Python · Flask · MongoDB · Git
+UiPath · Maestro · MCP · Supabase · Python · Flask · MongoDB · Git
 
 ### Projects
+- 🤖 **[Candidate Intake Agents](https://github.com/HARMEET2211/candidate-intake-agents)**: five UiPath AI agents read a candidate file from email, check it, save it to Supabase through MCP and update HR, with a person reviewing missing details. Built with UiPath Studio Web and Maestro.
 - ✈️ **[Flight Offer Watch](https://github.com/HARMEET2211/flight-offer-watch)**: checks Paytm and EaseMyTrip flight offers on their official pages, keeps a history, and publishes a searchable page and digest. Built with Node.js and SQLite, with tests. [See the demo](https://harmeet2211.github.io/flight-offer-watch-demo/)
 
 ### Outside work
