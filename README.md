@@ -11,7 +11,7 @@ I'm a technical person exploring **AI and technical agents**. I'm currently work
 UiPath · Python · Flask · MongoDB · Git
 
 ### Projects
-- ✈️ **[Flight Offer Watch](https://github.com/HARMEET2211/flight-offer-watch-demo)**: a searchable page and short digest of Paytm and EaseMyTrip flight offers in India, with codes, deadlines and links to the source. [See the demo](https://harmeet2211.github.io/flight-offer-watch-demo/)
+- ✈️ **[Flight Offer Watch](https://github.com/HARMEET2211/flight-offer-watch)**: checks Paytm and EaseMyTrip flight offers on their official pages, keeps a history, and publishes a searchable page and digest. Built with Node.js and SQLite, with tests. [See the demo](https://harmeet2211.github.io/flight-offer-watch-demo/)
 
 ### Outside work
 🏏 Cricket fan. I stream Cricket 26 on [YouTube](https://www.youtube.com/@cricketersingh1082).
