@@ -14,7 +14,7 @@ UiPath · Maestro · MCP · Supabase · Python · Flask · MongoDB · Git
 🏅 UiPath Certified Professional: Automation Developer Professional (August 2024)
 
 ### Speaking
-🎤 UiPath Community Delhi NCR: [Connecting Ecosystems: Remote MCP, Supabase & Maestro](https://community.uipath.com/events/details/uipath-delhi-ncr-presents-session-55-connecting-ecosystems-remote-mcp-supabase-amp-maestro/) (November 2026)
+🎤 UiPath Community speaker on MCP and Maestro
 
 ### Projects
 - 🤖 **[Candidate Intake Agents](https://github.com/HARMEET2211/candidate-intake-agents)**: five UiPath AI agents read a candidate file from email, check it, save it to Supabase through MCP and update HR, with a person reviewing missing details. Built with UiPath Studio Web and Maestro.
